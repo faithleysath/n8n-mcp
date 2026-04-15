@@ -19,6 +19,7 @@
     "build:ui": "cd ui-apps && npm install && npm run build",
     "build:all": "npm run build:ui && npm run build",
     "rebuild": "node dist/scripts/rebuild.js",
+    "update:whitelist:nodes": "node dist/scripts/update-whitelist-nodes.js",
     "rebuild:optimized": "node dist/scripts/rebuild-optimized.js",
     "validate": "node dist/scripts/validate.js",
     "test-nodes": "node dist/scripts/test-nodes.js",
@@ -125,6 +126,7 @@
     "dist/**/*",
     "ui-apps/dist/**/*",
     "data/nodes.db",
+    "data/community-packages.json",
     "data/workflow-patterns.json",
     ".env.example",
     "README.md",
@@ -154,6 +156,7 @@
     "vitest": "^3.2.4"
   },
   "dependencies": {
+    "@faithleysath/n8n-nodes-docker": "^1.0.1",
     "@modelcontextprotocol/sdk": "1.28.0",
     "@n8n/n8n-nodes-langchain": "^2.14.1",
     "@supabase/supabase-js": "^2.57.4",

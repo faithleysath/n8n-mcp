@@ -27,11 +27,11 @@ async function rebuild() {
   // Initialize database
   const schema = fs.readFileSync(path.join(__dirname, '../../src/database/schema.sql'), 'utf8');
   db.exec(schema);
-  
+
   // Clear existing data
   db.exec('DELETE FROM nodes');
   console.log('🗑️  Cleared existing data\n');
-  
+
   // Load all nodes
   const nodes = await loader.loadAllNodes();
   console.log(`📦 Loaded ${nodes.length} nodes from packages\n`);

@@ -1,0 +1,9 @@
+{
+  "packages": [
+    {
+      "name": "@faithleysath/n8n-nodes-docker",
+      "enabled": true,
+      "verified": false
+    }
+  ]
+}
